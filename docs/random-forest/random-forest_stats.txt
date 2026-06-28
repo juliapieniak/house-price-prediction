@@ -1,0 +1,4 @@
+Random Forest
+Training time: 7.47s
+RMSE 28505.63386813141
+R² 0.8940630241432785

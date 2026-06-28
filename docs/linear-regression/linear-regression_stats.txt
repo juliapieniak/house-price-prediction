@@ -1,0 +1,4 @@
+Linear Regression
+Training time: 0.05s
+RMSE: 31259.14102900861
+R²: 0.8726085603822337
